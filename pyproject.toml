@@ -1,0 +1,9 @@
+[project]
+name = "SubtitleMCP"
+description = "Subtitle downloader and analyzer"
+version = "1.0.0"
+authors = [{ name = "Ruben Lousada", email = "ruben.lousada.dev@gmail.com" }]
+
+dependencies = [
+    "FastMCP==1.0",
+]
